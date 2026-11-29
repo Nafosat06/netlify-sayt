@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WordMaster - Aqlli so'z yodlash tizimi</title>
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="dizayn.css">
+    <style>
+        section {
+            scroll-margin-top: 90px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-md navbar-dark bg-primary fixed-top">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="#bosh">
+            <img src="logo.png" alt="WordMaster logo"
+                 width="40" height="40" class="rounded-pill img-fluid">
+            WordMaster
+        </a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-controls="menu" aria-expanded="false" aria-label="Menyuni ochish">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+
+            <ul class="navbar-nav me-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="#bosh">
+                        <i class="bi bi-house-door me-1"></i>Bosh sahifa
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#sozqoshish">
+                        <i class="bi bi-plus-circle me-1"></i>So'z qo'shish
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#sozlar">
+                        <i class="bi bi-journal-text me-1"></i>So'zlarim
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#test">
+                        <i class="bi bi-check2-square me-1"></i>Kunlik test
+                    </a>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#"
+                       role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        <i class="bi bi-collection-play me-1"></i>Darslar
+                    </a>
+
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#darslar"><i class="bi bi-headphones me-1"></i>Audio darslar</a></li>
+                        <li><a class="dropdown-item" href="#darslar"><i class="bi bi-youtube me-1"></i>Video darslar</a></li>
+                        <li><a class="dropdown-item" href="#resurs"><i class="bi bi-file-earmark-pdf me-1"></i>Qo'llanmalar</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#aloqa">
+                        <i class="bi bi-envelope me-1"></i>Bog'lanish
+                    </a>
+                </li>
+
+            </ul>
+
+            <button class="btn btn-warning me-2"
+                    data-bs-toggle="modal" data-bs-target="#royxat">
+                <i class="bi bi-person-plus me-1"></i>Ro'yxatdan o'tish
+            </button>
+
+            <button class="btn btn-outline-light"
+                    data-bs-toggle="modal" data-bs-target="#kirish">
+                <i class="bi bi-box-arrow-in-right me-1"></i>Kirish
+            </button>
+
+        </div>
+    </div>
+</nav>
+
+
+<!-- BOSH SAHIFA -->
+<header id="bosh" class="container hero">
+    <div class="row align-items-center g-4">
+
+        <div class="col-12 col-md-7">
+            <h1 class="fw-bold">Ingliz tilini oson va aqlli usulda o'rganing!</h1>
+
+            <p class="lead">
+                WordMaster yordamida yangi inglizcha so'zlarni o'rganing,
+                ularni takrorlang va bilimlaringizni mustahkamlang.
+            </p>
+
+            <div class="d-flex flex-wrap gap-2">
+                <a href="#sozqoshish" class="btn btn-primary btn-lg">
+                    <i class="bi bi-plus-lg me-1"></i>So'z qo'shish
+                </a>
+
+                <button type="button" class="btn btn-outline-primary btn-lg"
+                        data-bs-toggle="popover" data-bs-placement="bottom"
+                        title="WordMaster qanday ishlaydi?"
+                        data-bs-content="Yangi so'z qo'shing, so'zlar jadvali va test orqali bilimingizni mustahkamlang.">
+                    <i class="bi bi-info-circle me-1"></i>Ma'lumot
+                </button>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-5 text-center">
+            <img src="image.png" alt="WordMaster"
+                 class="img-fluid hero-img">
+        </div>
+
+    </div>
+</header>
+
+
+<!--CAROUSEL -->
+<section class="container my-5">
+
+    <h2 class="section-title"><i class="bi bi-images me-2"></i>WordMaster imkoniyatlari</h2>
+
+    <div id="slayd" class="carousel slide" data-bs-ride="carousel">
+
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#slayd"
+                    data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#slayd"
+                    data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#slayd"
+                    data-bs-slide-to="2"></button>
+        </div>
+
+        <div class="carousel-inner">
+
+            <div class="carousel-item active">
+                <img src="carousel1.png"
+                     class="d-block w-100 img-fluid" alt="So'z o'rganish">
+                <div class="carousel-caption">
+                    <h3>Yangi so'zlarni o'rganing</h3>
+                    <p>Har kuni yangi so'zlar bilan bilimlaringizni oshiring.</p>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <img src="carousel2.png"
+                     class="d-block w-100 img-fluid" alt="So'zlarni takrorlash">
+                <div class="carousel-caption">
+                    <h3>So'zlarni takrorlang</h3>
+                    <p>O'rgangan so'zlaringizni muntazam mustahkamlang.</p>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <img src="carousel3.png"
+                     class="d-block w-100 img-fluid" alt="Bilimni tekshirish">
+                <div class="carousel-caption">
+                    <h3>Bilimingizni sinang</h3>
+                    <p>Testlar orqali bilim darajangizni tekshiring.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <button class="carousel-control-prev" type="button"
+                data-bs-target="#slayd" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button class="carousel-control-next" type="button"
+                data-bs-target="#slayd" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+
+    </div>
+</section>
+
+
+<!-- LOYIHA AFZALLIKLARI -->
+<section class="container my-5">
+
+    <h2 class="section-title"><i class="bi bi-grid me-2"></i>Nima uchun WordMaster?</h2>
+
+    <div class="row g-4">
+
+        <div class="col-12 col-sm-6 col-lg-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body text-center">
+                    <h4><i class="bi bi-book text-primary me-1"></i>So'z yodlash</h4>
+                    <p>Yangi inglizcha so'zlarni o'rganish.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body text-center">
+                    <h4><i class="bi bi-check2-circle text-success me-1"></i>Kunlik test</h4>
+                    <p>O'rgangan bilimlaringizni sinab ko'rish.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-sm-12 col-lg-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body text-center">
+                    <h4><i class="bi bi-volume-up text-info me-1"></i>Audio va video</h4>
+                    <p>Tinglash va tomosha qilish orqali o'rganish.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!--  HTML MAP -->
+<section class="container my-5" id="learning-map">
+
+    <h2 class="section-title"><i class="bi bi-map me-2"></i>O'rganish xaritasi</h2>
+
+    <p class="text-center">
+        O'rganmoqchi bo'lgan bo'limingizni tanlang.
+    </p>
+
+    <div class="map-scroll text-center">
+        <img src="learning map.png"
+             alt="WordMaster o'rganish xaritasi"
+             usemap="#wordmastermap"
+             width="700" height="200" class="img-fluid">
+
+        <map name="wordmastermap">
+
+            <area shape="rect"
+                  coords="0,0,230,200"
+                  href="#sozqoshish"
+                  alt="Yangi so'z qo'shish"
+                  title="Yangi so'z qo'shish">
+
+            <area shape="rect"
+                  coords="230,0,460,200"
+                  href="#sozlar"
+                  alt="So'zlarim"
+                  title="So'zlarim">
+
+            <area shape="rect"
+                  coords="460,0,700,200"
+                  href="#test"
+                  alt="Kunlik test"
+                  title="Kunlik test">
+
+        </map>
+    </div>
+
+</section>
+
+
+<!-- SO'Z QO'SHISH FORMASI -->
+<section id="sozqoshish" class="container my-5">
+
+    <div class="form-box">
+
+        <div class="d-flex flex-wrap justify-content-between align-items-center mb-3 gap-2">
+            <h2 class="section-title mb-0"><i class="bi bi-plus-circle me-2"></i>Yangi so'z qo'shish</h2>
+
+            <div class="btn-group">
+                <button type="button" class="btn btn-outline-primary btn-sm dropdown-toggle"
+                        data-bs-toggle="dropdown" aria-expanded="false">
+                    Bo'lim andozalari
+                </button>
+                <ul class="dropdown-menu dropdown-menu-end">
+                    <li><a class="dropdown-item" href="#sozlar">So'zlar jadvaliga o'tish</a></li>
+                    <li><a class="dropdown-item" href="#test">Kunlik testga o'tish</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <form action="valid.php" method="post">
+
+            <div class="row g-3">
+
+                <div class="col-12 col-md-6">
+                    <label for="english" class="form-label">Inglizcha so'z</label>
+                    <div class="input-group">
+                        <span class="input-group-text">EN</span>
+                        <input type="text" class="form-control"
+                               id="english" name="english_word"
+                               placeholder="Masalan: Apple"
+                               minlength="2" maxlength="40"
+                               autocomplete="on" autofocus required>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <label for="uzbek" class="form-label">O'zbekcha tarjimasi</label>
+                    <div class="input-group">
+                        <span class="input-group-text">UZ</span>
+                        <input type="text" class="form-control"
+                               id="uzbek" name="uzbek_word"
+                               placeholder="Masalan: Olma"
+                               minlength="2" maxlength="50" required>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <label for="category" class="form-label">So'z kategoriyasi</label>
+                    <select class="form-select" id="category" name="category">
+                        <option value="">Kategoriyani tanlang</option>
+                        <option value="food">Oziq-ovqat</option>
+                        <option value="education">Ta'lim</option>
+                        <option value="family">Oila</option>
+                        <option value="nature">Tabiat</option>
+                        <option value="other">Boshqa</option>
+                    </select>
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <label for="level" class="form-label">Qiyinlik darajasi</label>
+                    <select class="form-select" id="level" name="level">
+                        <option value="easy">Oson</option>
+                        <option value="medium">O'rtacha</option>
+                        <option value="hard">Qiyin</option>
+                    </select>
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <label class="form-label d-block">So'z turi</label>
+
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio"
+                               name="word_type" id="noun" value="noun" checked>
+                        <label class="form-check-label" for="noun">Ot</label>
+                    </div>
+
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio"
+                               name="word_type" id="verb" value="verb">
+                        <label class="form-check-label" for="verb">Fe'l</label>
+                    </div>
+
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio"
+                               name="word_type" id="adjective" value="adjective">
+                        <label class="form-check-label" for="adjective">Sifat</label>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <label for="color" class="form-label">Rang tanlang</label>
+                    <input type="color" class="form-control form-control-color"
+                           id="color" name="word_color" value="#0d6efd"
+                           data-bs-toggle="tooltip" title="So'z belgisi rangi">
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <label for="remember" class="form-label"
+                           data-bs-toggle="tooltip" title="0 dan 100 gacha baholang">
+                        So'zni qanchalik yaxshi bilasiz?
+                        <i class="bi bi-question-circle ms-1"></i>
+                    </label>
+                    <input type="range" class="form-range"
+                           id="remember" name="remember_level"
+                           min="0" max="100" value="50">
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <label for="date" class="form-label">O'rganilgan sana</label>
+                    <input type="date" class="form-control"
+                           id="date" name="learn_date">
+                </div>
+
+                <div class="col-12">
+                    <label for="example" class="form-label">
+                        So'z ishtirokida gap tuzing
+                    </label>
+                    <textarea class="form-control" id="example"
+                              name="example" rows="4"
+                              placeholder="I eat an apple every day."></textarea>
+                </div>
+
+                <div class="col-12">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox"
+                               id="agree" name="agree" value="yes" required>
+                        <label class="form-check-label" for="agree">
+                            Ma'lumotlar to'g'riligini tasdiqlayman.
+                        </label>
+                    </div>
+                </div>
+
+                <div class="col-12 text-center">
+                    <button type="submit" class="btn btn-primary btn-lg">
+                        <i class="bi bi-check-lg me-1"></i>So'zni yuborish
+                    </button>
+                    <button type="reset" class="btn btn-secondary btn-lg">
+                        <i class="bi bi-arrow-counterclockwise me-1"></i>Tozalash
+                    </button>
+                </div>
+
+            </div>
+        </form>
+    </div>
+</section>
+
+
+<!--  SO'ZLAR JADVALI -->
+<section id="sozlar" class="container my-5">
+
+    <h2 class="section-title"><i class="bi bi-table me-2"></i>Namunaviy so'zlar jadvali</h2>
+
+    <div class="table-responsive">
+        <table class="table table-bordered table-striped table-hover">
+
+            <thead class="table-primary">
+                <tr>
+                    <th>№</th>
+                    <th>Inglizcha</th>
+                    <th>O'zbekcha</th>
+                    <th>Kategoriya</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Apple</td>
+                    <td>Olma</td>
+                    <td>Oziq-ovqat</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Beautiful</td>
+                    <td>Chiroyli</td>
+                    <td>Sifat</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Book</td>
+                    <td>Kitob</td>
+                    <td>Ta'lim</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Family</td>
+                    <td>Oila</td>
+                    <td>Oila</td>
+                </tr>
+            </tbody>
+
+        </table>
+    </div>
+</section>
+
+
+<!-- STATISTIKA -->
+<section class="container my-5">
+
+    <h2 class="section-title"><i class="bi bi-bar-chart me-2"></i>O'rganish statistikasi</h2>
+
+    <div class="row g-3 text-center">
+
+        <div class="col-6 col-md-3">
+            <div class="stat-card" data-bs-toggle="tooltip" title="Jami o'rganilgan so'zlar">
+                <h3>25</h3>
+                <p>O'rganilgan so'zlar</p>
+            </div>
+        </div>
+
+        <div class="col-6 col-md-3">
+            <div class="stat-card" data-bs-toggle="tooltip" title="Takrorlangan so'zlar soni">
+                <h3>10</h3>
+                <p>Takrorlangan so'zlar</p>
+            </div>
+        </div>
+
+        <div class="col-6 col-md-3">
+            <div class="stat-card" data-bs-toggle="tooltip" title="Ishlangan kunlik testlar">
+                <h3>5</h3>
+                <p>Kunlik testlar</p>
+            </div>
+        </div>
+
+        <div class="col-6 col-md-3">
+            <div class="stat-card" data-bs-toggle="tooltip" title="Faol o'rganish kunlari">
+                <h3>7</h3>
+                <p>O'rganish kunlari</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- KUNLIK TEST -->
+<section id="test" class="container my-5">
+
+    <div class="form-box">
+
+        <h2 class="section-title"><i class="bi bi-patch-question me-2"></i>Kunlik test</h2>
+
+        <form action="#" method="get">
+
+            <p><b>1. "Apple" so'zining tarjimasi qaysi?</b></p>
+
+            <div class="form-check">
+                <input class="form-check-input" type="radio"
+                       name="question1" id="answer1" value="olma">
+                <label class="form-check-label" for="answer1">Olma</label>
+            </div>
+
+            <div class="form-check">
+                <input class="form-check-input" type="radio"
+                       name="question1" id="answer2" value="kitob">
+                <label class="form-check-label" for="answer2">Kitob</label>
+            </div>
+
+            <div class="form-check">
+                <input class="form-check-input" type="radio"
+                       name="question1" id="answer3" value="suv">
+                <label class="form-check-label" for="answer3">Suv</label>
+            </div>
+
+            <button type="submit" class="btn btn-success mt-3">
+                <i class="bi bi-send-check me-1"></i>Javobni yuborish
+            </button>
+
+        </form>
+    </div>
+</section>
+
+
+<!-- VIDEO VA AUDIO DARSLAR  -->
+<section id="darslar" class="container my-5">
+
+    <h2 class="text-center mb-4">
+        <i class="bi bi-play-btn me-2"></i>Video va audio darslar
+    </h2>
+
+    <p class="text-center mb-5">
+        Ingliz tilini video darslar, talaffuz mashqlari
+        va tinglab tushunish orqali o'rganing.
+    </p>
+
+    <div class="row g-4">
+        <div class="col-12 col-md-6">
+            <div class="card shadow-sm p-4 h-100">
+
+                <h4><i class="bi bi-youtube text-danger me-1"></i>Video darslar</h4>
+
+                <p>
+                    Kerakli ingliz tili mavzusini kiriting.
+                    YouTube videolarini qidiring.
+                </p>
+
+                <form action="https://www.youtube.com/results"
+                      method="get"
+                      target="_blank">
+
+                    <input
+                        type="text"
+                        name="search_query"
+                        class="form-control mb-3"
+                        placeholder="Masalan: English grammar"
+                        required>
+
+                    <button type="submit"
+                            class="btn btn-danger w-100">
+                        <i class="bi bi-search me-1"></i>YouTube videolarini qidirish
+                    </button>
+
+                </form>
+
+            </div>
+        </div>
+
+        <!-- AUDIO QIDIRISH -->
+        <div class="col-12 col-md-6">
+            <div class="card shadow-sm p-4 h-100">
+
+                <h4><i class="bi bi-headphones text-success me-1"></i>So'z talaffuzi va audio</h4>
+
+                <p>
+                    Inglizcha so'zni kiriting va uning
+                    talaffuziga oid audio materiallarni qidiring.
+                </p>
+
+                <form action="https://www.google.com/search"
+                      method="get"
+                      target="_blank">
+
+                    <input
+                        type="text"
+                        name="q"
+                        class="form-control mb-3"
+                        placeholder="Masalan: beautiful pronunciation audio"
+                        required>
+
+                    <button type="submit"
+                            class="btn btn-success w-100">
+                        <i class="bi bi-search me-1"></i>Audio darslarni qidirish
+                    </button>
+
+                </form>
+
+            </div>
+        </div>
+
+        <!-- TALAFFUZ MASHQLARI -->
+        <div class="col-12 col-md-6">
+            <div class="card h-100 shadow-sm p-3">
+
+                <h4 class="card-title">
+                    Talaffuz mashqlari
+                </h4>
+
+                <p class="card-text">
+                    Inglizcha so'zlarning to'g'ri talaffuzini
+                    o'rganish va mashq qilish.
+                </p>
+
+                <a href="https://www.bbc.co.uk/learningenglish"
+                   target="_blank"
+                   class="btn btn-success mt-3">
+                    BBC Learning English
+                </a>
+
+            </div>
+        </div>
+
+
+        <!--  TINGLAB TUSHUNISH -->
+        <div class="col-12 col-md-6">
+            <div class="card h-100 shadow-sm p-3">
+
+                <h4 class="card-title">
+                    Tinglab tushunish
+                </h4>
+
+                <p class="card-text">
+                    Ingliz tilidagi audio materiallarni
+                    tinglab, eshitib tushunish ko'nikmasini rivojlantiring.
+                </p>
+
+                <a href="https://learningenglish.voanews.com/"
+                   target="_blank"
+                   class="btn btn-info mt-3">
+                    VOA Learning English
+                </a>
+
+            </div>
+        </div>
+
+
+        <!-- SO'Z TALAFFUZI -->
+        <div class="col-12 col-md-6">
+            <div class="card h-100 shadow-sm p-3">
+
+                <h4 class="card-title">
+                    So'z talaffuzi
+                </h4>
+
+                <p class="card-text">
+                    Inglizcha so'zlarning audio shaklini
+                    tinglang va talaffuzini o'rganing.
+                </p>
+
+                <audio controls class="w-100 mt-2">
+                    <source src="audio/word.mp3" type="audio/mpeg">
+                    Brauzeringiz audio faylni qo'llab-quvvatlamaydi.
+                </audio>
+
+                <small class="text-muted mt-2">
+                    Namuna: inglizcha so'z talaffuzi
+                </small>
+
+            </div>
+        </div>
+
+
+        <!--  QO'SHIMCHA DARSLAR (LIST-GROUP) -->
+        <div class="col-12">
+            <div class="card shadow-sm p-4">
+
+                <h4 class="card-title">
+                    <i class="bi bi-list-ul me-1"></i>Qo'shimcha darslar
+                </h4>
+
+                <p class="card-text">
+                    Ingliz tilini yanada chuqurroq o'rganish
+                    uchun quyidagi ta'lim manbalaridan foydalaning.
+                </p>
+
+                <div class="list-group list-group-flush">
+                    <a href="https://www.bbc.co.uk/learningenglish"
+                       target="_blank"
+                       class="list-group-item list-group-item-action">
+                        BBC Learning English — ingliz tili darslari
+                    </a>
+
+                    <a href="https://learningenglish.voanews.com/"
+                       target="_blank"
+                       class="list-group-item list-group-item-action">
+                        VOA Learning English — audio va video darslar
+                    </a>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+</section>
+<!--  PDF QO'LLANMA -->
+<section id="resurs" class="container my-5">
+
+    <h2 class="section-title"><i class="bi bi-file-earmark-pdf me-2"></i>Foydali qo'llanmalar</h2>
+
+    <div class="resource-box text-center">
+        <p>Ingliz tilini o'rganish bo'yicha PDF qo'llanma.</p>
+
+        <a href="fayllar/english-guide.pdf"
+           target="_blank" class="btn btn-outline-primary">
+            PDF qo'llanmani ochish
+        </a>
+    </div>
+</section>
+
+
+<!-- RO'YXATDAN O'TISH MODAL -->
+<div class="modal fade" id="royxat" tabindex="-1">
+
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title">Ro'yxatdan o'tish</h5>
+                <button type="button" class="btn-close"
+                        data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+                <form action="#" method="get">
+
+                    <label for="regname" class="form-label">Ism</label>
+                    <input type="text" class="form-control mb-3"
+                           id="regname" name="regname" required>
+
+                    <label for="regemail" class="form-label">Email</label>
+                    <input type="email" class="form-control mb-3"
+                           id="regemail" name="regemail" required>
+
+                    <label for="regpass" class="form-label">Parol</label>
+                    <input type="password" class="form-control mb-3"
+                           id="regpass" name="regpass"
+                           minlength="6" required>
+
+                    <button type="submit" class="btn btn-primary w-100">
+                        Ro'yxatdan o'tish
+                    </button>
+
+                </form>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+<!--  TIZIMGA KIRISH  -->
+<div class="modal fade" id="kirish" tabindex="-1">
+
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title">Tizimga kirish</h5>
+                <button type="button" class="btn-close"
+                        data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+                <form action="#" method="get">
+
+                    <label for="loginemail" class="form-label">Email</label>
+                    <input type="email" class="form-control mb-3"
+                           id="loginemail" name="loginemail" required>
+
+                    <label for="loginpass" class="form-label">Parol</label>
+                    <input type="password" class="form-control mb-3"
+                           id="loginpass" name="loginpass" required>
+
+                    <button type="submit" class="btn btn-success w-100">
+                        Kirish
+                    </button>
+
+                </form>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+<!--  ALOQA  -->
+<section id="aloqa" class="container my-5">
+
+    <div class="form-box">
+
+        <h2 class="section-title"><i class="bi bi-chat-dots me-2"></i>Biz bilan bog'laning</h2>
+
+        <form action="#" method="get">
+
+            <div class="mb-3">
+                <label for="contactname" class="form-label">Ismingiz</label>
+                <input type="text" class="form-control"
+                       id="contactname" name="contactname" required>
+            </div>
+
+            <div class="mb-3">
+                <label for="contactemail" class="form-label">Email</label>
+                <input type="email" class="form-control"
+                       id="contactemail" name="contactemail" required>
+            </div>
+
+            <div class="mb-3">
+                <label for="message" class="form-label">Xabar</label>
+                <textarea class="form-control" id="message"
+                          name="message" rows="4" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+                <i class="bi bi-send me-1"></i>Xabar yuborish
+            </button>
+
+        </form>
+    </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="text-center text-white bg-primary p-4">
+
+    <h4>WordMaster</h4>
+    <p>Ingliz tilini o'rganishning aqlli usuli.</p>
+    <p>
+        <a href="#bosh" class="text-white">Bosh sahifa</a> |
+        <a href="#sozlar" class="text-white">So'zlarim</a> |
+        <a href="#aloqa" class="text-white">Bog'lanish</a>
+    </p>
+
+    <p>© 2026 WordMaster. Barcha huquqlar himoyalangan.</p>
+
+</footer>
+<script src="js/bootstrap.bundle.min.js"></script>
+<script>
+    const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+    [...tooltipTriggerList].map(el => new bootstrap.Tooltip(el));
+
+    const popoverTriggerList = document.querySelectorAll('[data-bs-toggle="popover"]');
+    [...popoverTriggerList].map(el => new bootstrap.Popover(el));
+</script>
+</body>
+</html>
+
